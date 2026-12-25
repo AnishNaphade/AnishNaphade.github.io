@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lunar 4x Super-Resolution (ESRGAN + DCGAN) — Live Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg: #0b0f17; --card: #121826; --border: #1f293d; --text: #f3f4f6; --muted: #9ca3af; --accent: #3b82f6; --accent2: #10b981; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter Tight', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .nav { border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; max-width: 1120px; margin: 0 auto; }
+    .brand { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); font-weight: 600; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 36px 24px 72px; }
+    .badge { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent2); background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { font-size: clamp(26px, 3.5vw, 38px); letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sub { color: var(--muted); margin-bottom: 24px; max-width: 760px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 28px; }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .kpi-val { font-size: 22px; font-weight: 700; font-family: 'JetBrains Mono', monospace; color: #fff; }
+    .kpi-lbl { font-size: 12px; color: var(--muted); }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 28px; }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 10px; }
+    .compare-box { position: relative; width: 100%; max-width: 760px; aspect-ratio: 4 / 3; margin: 0 auto; overflow: hidden; border-radius: 10px; border: 1px solid var(--border); user-select: none; cursor: ew-resize; background: #000; }
+    .compare-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+    .lr-layer { image-rendering: pixelated; }
+    .sr-wrap { position: absolute; inset: 0; overflow: hidden; width: 50%; border-right: 2px solid #fff; }
+    .sr-wrap img { width: 100%; max-width: none; }
+    .handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background: var(--accent); border: 2px solid #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; pointer-events: none; box-shadow: 0 4px 14px rgba(0,0,0,0.5); }
+    .label-pill { position: absolute; top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 4px 9px; border-radius: 6px; background: rgba(0,0,0,0.72); border: 1px solid rgba(255,255,255,0.2); z-index: 4; }
+    .lbl-left { left: 12px; }
+    .lbl-right { right: 12px; }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .two-col img { width: 100%; border-radius: 8px; border: 1px solid var(--border); margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/demos/">Anish Naphade <span style="color:var(--muted);font-weight:400">/ Demos</span></a>
+    <nav class="nav-links">
+      <a href="/demos/traff-ai/">Traff-AI</a>
+      <a href="/demos/sentiment/">Sentiment RecSys</a>
+      <a href="/demos/lunar/" class="active">Lunar ESRGAN</a>
+      <a href="https://github.com/AnishNaphade/Lunar-Image-Generation-and-Super-Resolution" target="_blank">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <span class="badge">SCOPUS ELSEVIER ACT-2026 • PYTORCH</span>
+    <h1>Lunar Image Generation &amp; 4x Super-Resolution</h1>
+    <p class="sub">Two-stage deep learning pipeline: DCGAN for synthetic lunar surface generation + ESRGAN (RRDBNet with VGG-19 perceptual loss) for 4× super-resolution upscaling (64×64 → 256×256).</p>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-val">29.92 dB</div><div class="kpi-lbl">PSNR (+18% vs Bicubic)</div></div>
+      <div class="kpi"><div class="kpi-val">0.8634</div><div class="kpi-lbl">Structural Similarity (SSIM)</div></div>
+      <div class="kpi"><div class="kpi-val">0.70</div><div class="kpi-lbl">Fréchet Inception Distance (FID)</div></div>
+      <div class="kpi"><div class="kpi-val">65 Epochs</div><div class="kpi-lbl">VGG-19 Feature Perceptual Loss</div></div>
+    </div>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2 style="font-size:18px;">Interactive Before / After Inspector</h2>
+          <p style="font-size:13px;color:var(--muted);">Drag the slider across the actual lunar surface sample (<code style="color:#d1d5db">0017MR...DRCL</code>) to compare Low-Res input vs. 4× ESRGAN output.</p>
+        </div>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);" id="pct">50% Split</span>
+      </div>
+
+      <div class="compare-box" id="compareBox">
+        <span class="label-pill lbl-left">ESRGAN 4× Super-Res</span>
+        <span class="label-pill lbl-right">Low-Res Input (Pixelated)</span>
+        <img src="img/lr_sample.jpg" alt="Low Resolution Lunar Input" class="lr-layer" />
+        <div class="sr-wrap" id="srWrap">
+          <img src="img/sr_sample.webp" alt="4x ESRGAN Super-Resolved Output" id="srImg" />
+        </div>
+        <div class="handle" id="handle">↔</div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="panel">
+        <h3 style="font-size:16px;">RRDBNet Generator Architecture</h3>
+        <p style="font-size:13px;color:var(--muted);">Residual-in-Residual Dense Blocks without Batch Normalization to eliminate artifacts on fine crater edges.</p>
+        <img src="img/architecture.jpg" alt="ESRGAN Architecture" />
+      </div>
+      <div class="panel">
+        <h3 style="font-size:16px;">Qualitative Comparison</h3>
+        <p style="font-size:13px;color:var(--muted);">Side-by-side texture preservation against standard bicubic and SRGAN baselines.</p>
+        <img src="img/qualitative_cmp_01.jpg" alt="Qualitative Comparison" />
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const box = document.getElementById('compareBox');
+    const srWrap = document.getElementById('srWrap');
+    const srImg = document.getElementById('srImg');
+    const handle = document.getElementById('handle');
+    const pctLabel = document.getElementById('pct');
+    let dragging = false;
+
+    function syncSize() {
+      srImg.style.width = box.clientWidth + 'px';
+      srImg.style.height = box.clientHeight + 'px';
+    }
+    window.addEventListener('resize', syncSize);
+    syncSize();
+
+    function setPos(clientX) {
+      const rect = box.getBoundingClientRect();
+      let x = Math.max(0, Math.min(clientX - rect.left, rect.width));
+      const pct = (x / rect.width) * 100;
+      srWrap.style.width = pct + '%';
+      handle.style.left = pct + '%';
+      pctLabel.textContent = Math.round(pct) + '% Split';
+    }
+
+    box.addEventListener('pointerdown', (e) => { dragging = true; setPos(e.clientX); });
+    window.addEventListener('pointerup', () => dragging = false);
+    window.addEventListener('pointermove', (e) => { if (dragging) setPos(e.clientX); });
+  </script>
+</body>
+</html>

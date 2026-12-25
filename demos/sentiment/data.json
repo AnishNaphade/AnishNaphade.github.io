@@ -1,0 +1,1488 @@
+{
+  "total_users": 350,
+  "total_reviews": 2372,
+  "segments": [
+    {
+      "user_id": "USER_0001",
+      "name": "David Brown",
+      "country": "United States",
+      "recency": 26,
+      "frequency": 11,
+      "monetary": 2079.49,
+      "avg_rating": 2.64,
+      "avg_sentiment": 0.152,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0002",
+      "name": "Emily Taylor",
+      "country": "Germany",
+      "recency": 188,
+      "frequency": 2,
+      "monetary": 84.94,
+      "avg_rating": 2.5,
+      "avg_sentiment": 0.135,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0003",
+      "name": "Riley Jones",
+      "country": "United Kingdom",
+      "recency": 127,
+      "frequency": 4,
+      "monetary": 528.74,
+      "avg_rating": 2.25,
+      "avg_sentiment": 0.073,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0004",
+      "name": "Sarah Lee",
+      "country": "United Kingdom",
+      "recency": 31,
+      "frequency": 2,
+      "monetary": 50.79,
+      "avg_rating": 4.5,
+      "avg_sentiment": 0.077,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0005",
+      "name": "Lucas Dubois",
+      "country": "United States",
+      "recency": 144,
+      "frequency": 4,
+      "monetary": 1337.83,
+      "avg_rating": 4.25,
+      "avg_sentiment": 0.634,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0006",
+      "name": "Alex Williams",
+      "country": "Germany",
+      "recency": 239,
+      "frequency": 3,
+      "monetary": 338.98,
+      "avg_rating": 4.0,
+      "avg_sentiment": 0.704,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0007",
+      "name": "Riley King",
+      "country": "United States",
+      "recency": 290,
+      "frequency": 1,
+      "monetary": 325.0,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.637,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0008",
+      "name": "Olivia Davis",
+      "country": "France",
+      "recency": 140,
+      "frequency": 2,
+      "monetary": 849.98,
+      "avg_rating": 4.0,
+      "avg_sentiment": 0.897,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0009",
+      "name": "Riley Clark",
+      "country": "India",
+      "recency": 132,
+      "frequency": 3,
+      "monetary": 710.4,
+      "avg_rating": 3.67,
+      "avg_sentiment": 0.54,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0010",
+      "name": "Alex Miller",
+      "country": "France",
+      "recency": 28,
+      "frequency": 11,
+      "monetary": 2224.89,
+      "avg_rating": 3.18,
+      "avg_sentiment": 0.17,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0011",
+      "name": "Priya Taylor",
+      "country": "Canada",
+      "recency": 30,
+      "frequency": 10,
+      "monetary": 2132.68,
+      "avg_rating": 4.8,
+      "avg_sentiment": 0.701,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0012",
+      "name": "Pat Patel",
+      "country": "United Kingdom",
+      "recency": 29,
+      "frequency": 12,
+      "monetary": 2121.7,
+      "avg_rating": 2.75,
+      "avg_sentiment": 0.188,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0013",
+      "name": "Taylor Mueller",
+      "country": "United Kingdom",
+      "recency": 78,
+      "frequency": 8,
+      "monetary": 2306.43,
+      "avg_rating": 4.62,
+      "avg_sentiment": 0.755,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0014",
+      "name": "Rahul Sharma",
+      "country": "India",
+      "recency": 6,
+      "frequency": 14,
+      "monetary": 2461.45,
+      "avg_rating": 4.21,
+      "avg_sentiment": 0.462,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0015",
+      "name": "Jordan Clark",
+      "country": "United Kingdom",
+      "recency": 247,
+      "frequency": 2,
+      "monetary": 239.94,
+      "avg_rating": 2.0,
+      "avg_sentiment": -0.038,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0016",
+      "name": "Marcus Williams",
+      "country": "India",
+      "recency": 190,
+      "frequency": 1,
+      "monetary": 89.99,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.681,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0017",
+      "name": "David Allen",
+      "country": "Australia",
+      "recency": 47,
+      "frequency": 24,
+      "monetary": 4472.56,
+      "avg_rating": 3.62,
+      "avg_sentiment": 0.4,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0018",
+      "name": "Lucas Davis",
+      "country": "United Kingdom",
+      "recency": 57,
+      "frequency": 3,
+      "monetary": 268.96,
+      "avg_rating": 4.67,
+      "avg_sentiment": 0.398,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0019",
+      "name": "Jordan Wilson",
+      "country": "India",
+      "recency": 4,
+      "frequency": 5,
+      "monetary": 272.35,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.824,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0020",
+      "name": "Taylor Wilson",
+      "country": "United Kingdom",
+      "recency": 210,
+      "frequency": 3,
+      "monetary": 462.98,
+      "avg_rating": 2.33,
+      "avg_sentiment": -0.034,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0021",
+      "name": "Marcus Taylor",
+      "country": "Japan",
+      "recency": 33,
+      "frequency": 3,
+      "monetary": 1899.95,
+      "avg_rating": 4.33,
+      "avg_sentiment": 0.67,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0022",
+      "name": "David Sharma",
+      "country": "Canada",
+      "recency": 34,
+      "frequency": 1,
+      "monetary": 696.0,
+      "avg_rating": 2.0,
+      "avg_sentiment": -0.556,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0023",
+      "name": "Rahul Sharma",
+      "country": "Germany",
+      "recency": 194,
+      "frequency": 1,
+      "monetary": 10.8,
+      "avg_rating": 4.0,
+      "avg_sentiment": 0.709,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0024",
+      "name": "Sarah Taylor",
+      "country": "United Kingdom",
+      "recency": 5,
+      "frequency": 24,
+      "monetary": 5229.9,
+      "avg_rating": 4.58,
+      "avg_sentiment": 0.626,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0025",
+      "name": "Emma Miller",
+      "country": "Germany",
+      "recency": 31,
+      "frequency": 13,
+      "monetary": 3282.68,
+      "avg_rating": 4.08,
+      "avg_sentiment": 0.702,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0026",
+      "name": "Chris Clark",
+      "country": "France",
+      "recency": 26,
+      "frequency": 5,
+      "monetary": 637.96,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.771,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0027",
+      "name": "Casey Lee",
+      "country": "Germany",
+      "recency": 8,
+      "frequency": 22,
+      "monetary": 4689.41,
+      "avg_rating": 4.36,
+      "avg_sentiment": 0.635,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0028",
+      "name": "Sarah Patel",
+      "country": "United States",
+      "recency": 242,
+      "frequency": 2,
+      "monetary": 358.8,
+      "avg_rating": 2.5,
+      "avg_sentiment": 0.056,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0029",
+      "name": "Riley Johnson",
+      "country": "Australia",
+      "recency": 99,
+      "frequency": 3,
+      "monetary": 342.38,
+      "avg_rating": 3.67,
+      "avg_sentiment": 0.78,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0030",
+      "name": "Marcus Taylor",
+      "country": "United Kingdom",
+      "recency": 69,
+      "frequency": 17,
+      "monetary": 3213.59,
+      "avg_rating": 4.53,
+      "avg_sentiment": 0.612,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0031",
+      "name": "Pat Hall",
+      "country": "Australia",
+      "recency": 6,
+      "frequency": 5,
+      "monetary": 1553.84,
+      "avg_rating": 4.4,
+      "avg_sentiment": 0.793,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0032",
+      "name": "Pat Wright",
+      "country": "France",
+      "recency": 5,
+      "frequency": 11,
+      "monetary": 4028.42,
+      "avg_rating": 4.18,
+      "avg_sentiment": 0.464,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0033",
+      "name": "David Clark",
+      "country": "Canada",
+      "recency": 158,
+      "frequency": 3,
+      "monetary": 1423.97,
+      "avg_rating": 4.33,
+      "avg_sentiment": 0.899,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0034",
+      "name": "Casey Jones",
+      "country": "Germany",
+      "recency": 87,
+      "frequency": 1,
+      "monetary": 339.98,
+      "avg_rating": 4.0,
+      "avg_sentiment": 0.709,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0035",
+      "name": "Emily Lee",
+      "country": "India",
+      "recency": 456,
+      "frequency": 2,
+      "monetary": 184.99,
+      "avg_rating": 2.5,
+      "avg_sentiment": 0.368,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0036",
+      "name": "Emily Hall",
+      "country": "France",
+      "recency": 100,
+      "frequency": 2,
+      "monetary": 397.99,
+      "avg_rating": 4.5,
+      "avg_sentiment": 0.641,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0037",
+      "name": "Lucas Mueller",
+      "country": "Australia",
+      "recency": 36,
+      "frequency": 2,
+      "monetary": 393.0,
+      "avg_rating": 3.5,
+      "avg_sentiment": 0.544,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0038",
+      "name": "Riley Jones",
+      "country": "Japan",
+      "recency": 237,
+      "frequency": 1,
+      "monetary": 249.0,
+      "avg_rating": 2.0,
+      "avg_sentiment": -0.75,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0039",
+      "name": "Taylor Johnson",
+      "country": "United Kingdom",
+      "recency": 346,
+      "frequency": 2,
+      "monetary": 739.99,
+      "avg_rating": 3.5,
+      "avg_sentiment": 0.746,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0040",
+      "name": "Sam Miller",
+      "country": "France",
+      "recency": 11,
+      "frequency": 14,
+      "monetary": 2531.8,
+      "avg_rating": 4.29,
+      "avg_sentiment": 0.659,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0041",
+      "name": "Emma Williams",
+      "country": "France",
+      "recency": 241,
+      "frequency": 1,
+      "monetary": 89.99,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.891,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0042",
+      "name": "Marcus Allen",
+      "country": "Japan",
+      "recency": 84,
+      "frequency": 3,
+      "monetary": 572.98,
+      "avg_rating": 4.33,
+      "avg_sentiment": 0.85,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0043",
+      "name": "Noah Taylor",
+      "country": "United States",
+      "recency": 568,
+      "frequency": 1,
+      "monetary": 79.99,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.948,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0044",
+      "name": "Sarah Brown",
+      "country": "India",
+      "recency": 191,
+      "frequency": 6,
+      "monetary": 917.91,
+      "avg_rating": 4.83,
+      "avg_sentiment": 0.626,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0045",
+      "name": "Daniel Patel",
+      "country": "United Kingdom",
+      "recency": 414,
+      "frequency": 4,
+      "monetary": 397.95,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.605,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0046",
+      "name": "Avery Dubois",
+      "country": "Canada",
+      "recency": 163,
+      "frequency": 14,
+      "monetary": 2330.42,
+      "avg_rating": 2.43,
+      "avg_sentiment": 0.003,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0047",
+      "name": "Liam Smith",
+      "country": "India",
+      "recency": 2,
+      "frequency": 13,
+      "monetary": 2629.89,
+      "avg_rating": 2.92,
+      "avg_sentiment": 0.256,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0048",
+      "name": "Noah Miller",
+      "country": "United Kingdom",
+      "recency": 116,
+      "frequency": 17,
+      "monetary": 2721.58,
+      "avg_rating": 4.35,
+      "avg_sentiment": 0.573,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0049",
+      "name": "David Anderson",
+      "country": "Germany",
+      "recency": 30,
+      "frequency": 14,
+      "monetary": 2207.79,
+      "avg_rating": 4.71,
+      "avg_sentiment": 0.703,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0050",
+      "name": "Sam Sharma",
+      "country": "Canada",
+      "recency": 470,
+      "frequency": 2,
+      "monetary": 209.97,
+      "avg_rating": 4.5,
+      "avg_sentiment": 0.873,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0051",
+      "name": "Olivia King",
+      "country": "United States",
+      "recency": 32,
+      "frequency": 4,
+      "monetary": 452.93,
+      "avg_rating": 3.5,
+      "avg_sentiment": 0.403,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0052",
+      "name": "Emma Patel",
+      "country": "Japan",
+      "recency": 271,
+      "frequency": 2,
+      "monetary": 94.99,
+      "avg_rating": 4.5,
+      "avg_sentiment": 0.836,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0053",
+      "name": "Alex Brown",
+      "country": "Australia",
+      "recency": 16,
+      "frequency": 9,
+      "monetary": 1482.89,
+      "avg_rating": 3.78,
+      "avg_sentiment": 0.42,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0054",
+      "name": "Avery Wilson",
+      "country": "United States",
+      "recency": 22,
+      "frequency": 7,
+      "monetary": 2061.87,
+      "avg_rating": 4.57,
+      "avg_sentiment": 0.775,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0055",
+      "name": "Riley Hall",
+      "country": "United Kingdom",
+      "recency": 181,
+      "frequency": 4,
+      "monetary": 542.98,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.571,
+      "cluster": 0,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0056",
+      "name": "Taylor Wright",
+      "country": "United Kingdom",
+      "recency": 11,
+      "frequency": 11,
+      "monetary": 2228.67,
+      "avg_rating": 4.27,
+      "avg_sentiment": 0.58,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0057",
+      "name": "Daniel Lee",
+      "country": "Canada",
+      "recency": 126,
+      "frequency": 3,
+      "monetary": 264.97,
+      "avg_rating": 2.67,
+      "avg_sentiment": 0.033,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0058",
+      "name": "Sam Wright",
+      "country": "Canada",
+      "recency": 494,
+      "frequency": 1,
+      "monetary": 599.98,
+      "avg_rating": 5.0,
+      "avg_sentiment": 0.886,
+      "cluster": 3,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    },
+    {
+      "user_id": "USER_0059",
+      "name": "Casey King",
+      "country": "France",
+      "recency": 37,
+      "frequency": 13,
+      "monetary": 2811.45,
+      "avg_rating": 3.62,
+      "avg_sentiment": 0.556,
+      "cluster": 2,
+      "segment_name": "Champions & Brand Advocates"
+    },
+    {
+      "user_id": "USER_0060",
+      "name": "Pat Lee",
+      "country": "Germany",
+      "recency": 113,
+      "frequency": 2,
+      "monetary": 447.99,
+      "avg_rating": 3.0,
+      "avg_sentiment": 0.359,
+      "cluster": 1,
+      "segment_name": "Hibernating / Dormant Shoppers"
+    }
+  ],
+  "products": [
+    {
+      "product_id": "PROD_010",
+      "product_name": "Stanley Quencher H2.0 FlowState Tumbler",
+      "category": "Home & Kitchen",
+      "price": 45.0,
+      "avg_rating": 3.87,
+      "avg_sentiment": 0.431,
+      "review_count": 126,
+      "cluster_affinity": {
+        "2": 83,
+        "0": 26,
+        "1": 7,
+        "3": 10
+      },
+      "sample_reviews": [
+        {
+          "title": "Stopped working after two weeks",
+          "text": "Extremely disappointed with this item. It malfunctioned shortly after arrival and customer support was unhelpful.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.38
+        },
+        {
+          "title": "Very frustrated with performance",
+          "text": "Arrived with missing parts and a damaged box. Regret buying this, look elsewhere for better alternatives.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.827
+        },
+        {
+          "title": "Highly recommend to everyone",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.895
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_013",
+      "product_name": "The Ordinary Niacinamide 10% Zinc 1% Serum",
+      "category": "Beauty & Health",
+      "price": 10.8,
+      "avg_rating": 4.05,
+      "avg_sentiment": 0.592,
+      "review_count": 126,
+      "cluster_affinity": {
+        "2": 85,
+        "1": 8,
+        "0": 23,
+        "3": 10
+      },
+      "sample_reviews": [
+        {
+          "title": "Waste of hard-earned money",
+          "text": "Overheats quickly and performance drops significantly. I expected much better durability for this price.",
+          "rating": 1.0,
+          "sentiment": "Negative",
+          "compound": -0.077
+        },
+        {
+          "title": "Disappointing experience",
+          "text": "The build quality is very cheap and feels flimsy. Definitely does not live up to the advertising claims.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.128
+        },
+        {
+          "title": "Five stars without question",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Negative",
+          "compound": -0.208
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_008",
+      "product_name": "Keurig K-Classic Single Serve Coffee Maker",
+      "category": "Home & Kitchen",
+      "price": 79.99,
+      "avg_rating": 4.06,
+      "avg_sentiment": 0.492,
+      "review_count": 126,
+      "cluster_affinity": {
+        "0": 24,
+        "2": 86,
+        "3": 6,
+        "1": 10
+      },
+      "sample_reviews": [
+        {
+          "title": "Mixed feelings about this",
+          "text": "Setup was slightly confusing, but once configured it works reasonably well. Battery life is just okay.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.571
+        },
+        {
+          "title": "Average experience",
+          "text": "It does what it says on the box. Nothing revolutionary, but it has not given me any major headaches either.",
+          "rating": 3.0,
+          "sentiment": "Neutral",
+          "compound": 0.0
+        },
+        {
+          "title": "Super fast delivery and fantastic build",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.922
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_020",
+      "product_name": "Samsung 990 PRO 2TB PCIe Gen4 NVMe SSD",
+      "category": "Computers & Accessories",
+      "price": 169.99,
+      "avg_rating": 4.06,
+      "avg_sentiment": 0.538,
+      "review_count": 124,
+      "cluster_affinity": {
+        "2": 85,
+        "1": 6,
+        "0": 28,
+        "3": 5
+      },
+      "sample_reviews": [
+        {
+          "title": "Works like magic",
+          "text": "This product works wonderfully and performs even better than advertised. Definitely worth every penny.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.917
+        },
+        {
+          "title": "Poor quality and terrible support",
+          "text": "Extremely disappointed with this item. It malfunctioned shortly after arrival and customer support was unhelpful.",
+          "rating": 1.0,
+          "sentiment": "Negative",
+          "compound": -0.636
+        },
+        {
+          "title": "Good but could be improved",
+          "text": "It does what it says on the box. Nothing revolutionary, but it has not given me any major headaches either.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.727
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_005",
+      "product_name": "Anker Portable Charger 20000mAh Power Bank",
+      "category": "Electronics",
+      "price": 39.99,
+      "avg_rating": 3.92,
+      "avg_sentiment": 0.502,
+      "review_count": 123,
+      "cluster_affinity": {
+        "2": 85,
+        "0": 26,
+        "1": 8,
+        "3": 4
+      },
+      "sample_reviews": [
+        {
+          "title": "Stopped working after two weeks",
+          "text": "Extremely disappointed with this item. It malfunctioned shortly after arrival and customer support was unhelpful.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.38
+        },
+        {
+          "title": "Works like magic",
+          "text": "I have been using this daily for over a month now. Durable, reliable, and exceeded my expectations completely.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.361
+        },
+        {
+          "title": "Brilliant product!",
+          "text": "I am genuinely impressed by the build quality and attention to detail. Set up took less than two minutes.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.784
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_011",
+      "product_name": "CeraVe Moisturizing Face and Body Cream",
+      "category": "Beauty & Health",
+      "price": 17.99,
+      "avg_rating": 4.02,
+      "avg_sentiment": 0.551,
+      "review_count": 123,
+      "cluster_affinity": {
+        "2": 79,
+        "0": 21,
+        "1": 11,
+        "3": 12
+      },
+      "sample_reviews": [
+        {
+          "title": "Absolute game changer",
+          "text": "This product works wonderfully and performs even better than advertised. Definitely worth every penny.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.886
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.872
+        },
+        {
+          "title": "Does the job nothing extraordinary",
+          "text": "Setup was slightly confusing, but once configured it works reasonably well. Battery life is just okay.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.571
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_007",
+      "product_name": "Ninja Air Fryer Pro 4-in-1",
+      "category": "Home & Kitchen",
+      "price": 119.99,
+      "avg_rating": 4.07,
+      "avg_sentiment": 0.509,
+      "review_count": 122,
+      "cluster_affinity": {
+        "2": 89,
+        "1": 6,
+        "0": 24,
+        "3": 3
+      },
+      "sample_reviews": [
+        {
+          "title": "Exceeded all expectations!",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.84
+        },
+        {
+          "title": "Fair enough for basic use",
+          "text": "Setup was slightly confusing, but once configured it works reasonably well. Battery life is just okay.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.654
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.922
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_004",
+      "product_name": "Apple AirPods Pro 2nd Gen",
+      "category": "Electronics",
+      "price": 249.0,
+      "avg_rating": 4.18,
+      "avg_sentiment": 0.55,
+      "review_count": 121,
+      "cluster_affinity": {
+        "2": 88,
+        "0": 27,
+        "1": 5,
+        "3": 1
+      },
+      "sample_reviews": [
+        {
+          "title": "Average experience",
+          "text": "Good functionality overall, though some features feel somewhat clunky. Expected a bit more refinement.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.44
+        },
+        {
+          "title": "Absolute game changer",
+          "text": "I am genuinely impressed by the build quality and attention to detail. Set up took less than two minutes.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.477
+        },
+        {
+          "title": "Absolute game changer",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.691
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_003",
+      "product_name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Electronics",
+      "price": 348.0,
+      "avg_rating": 3.83,
+      "avg_sentiment": 0.464,
+      "review_count": 121,
+      "cluster_affinity": {
+        "1": 12,
+        "2": 82,
+        "0": 25,
+        "3": 2
+      },
+      "sample_reviews": [
+        {
+          "title": "Good but could be improved",
+          "text": "It does what it says on the box. Nothing revolutionary, but it has not given me any major headaches either.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.727
+        },
+        {
+          "title": "Highly recommend to everyone",
+          "text": "I am genuinely impressed by the build quality and attention to detail. Set up took less than two minutes.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.709
+        },
+        {
+          "title": "Absolute game changer",
+          "text": "I am genuinely impressed by the build quality and attention to detail. Set up took less than two minutes.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.477
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_015",
+      "product_name": "Fitbit Charge 6 Fitness Tracker",
+      "category": "Sports & Outdoors",
+      "price": 139.95,
+      "avg_rating": 4.12,
+      "avg_sentiment": 0.542,
+      "review_count": 120,
+      "cluster_affinity": {
+        "2": 84,
+        "0": 23,
+        "1": 6,
+        "3": 7
+      },
+      "sample_reviews": [
+        {
+          "title": "Super fast delivery and fantastic build",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.922
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.872
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.872
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_009",
+      "product_name": "iRobot Roomba Robot Vacuum Cleaner",
+      "category": "Home & Kitchen",
+      "price": 299.99,
+      "avg_rating": 4.07,
+      "avg_sentiment": 0.573,
+      "review_count": 120,
+      "cluster_affinity": {
+        "0": 18,
+        "2": 88,
+        "1": 8,
+        "3": 6
+      },
+      "sample_reviews": [
+        {
+          "title": "Super fast delivery and fantastic build",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.922
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.922
+        },
+        {
+          "title": "Stopped working after two weeks",
+          "text": "Overheats quickly and performance drops significantly. I expected much better durability for this price.",
+          "rating": 1.0,
+          "sentiment": "Positive",
+          "compound": 0.25
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_014",
+      "product_name": "Bowflex SelectTech Adjustable Dumbbells Pair",
+      "category": "Sports & Outdoors",
+      "price": 429.0,
+      "avg_rating": 4.11,
+      "avg_sentiment": 0.542,
+      "review_count": 119,
+      "cluster_affinity": {
+        "2": 84,
+        "0": 19,
+        "1": 10,
+        "3": 6
+      },
+      "sample_reviews": [
+        {
+          "title": "Flawless performance",
+          "text": "This product works wonderfully and performs even better than advertised. Definitely worth every penny.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.929
+        },
+        {
+          "title": "Disappointing experience",
+          "text": "Overheats quickly and performance drops significantly. I expected much better durability for this price.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.077
+        },
+        {
+          "title": "Flawless performance",
+          "text": "I am genuinely impressed by the build quality and attention to detail. Set up took less than two minutes.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.751
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_002",
+      "product_name": "Kindle Paperwhite 16 GB",
+      "category": "Electronics",
+      "price": 139.99,
+      "avg_rating": 4.0,
+      "avg_sentiment": 0.503,
+      "review_count": 118,
+      "cluster_affinity": {
+        "2": 85,
+        "0": 20,
+        "1": 8,
+        "3": 5
+      },
+      "sample_reviews": [
+        {
+          "title": "Poor quality and terrible support",
+          "text": "Arrived with missing parts and a damaged box. Regret buying this, look elsewhere for better alternatives.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.818
+        },
+        {
+          "title": "Super fast delivery and fantastic build",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.948
+        },
+        {
+          "title": "Fair enough for basic use",
+          "text": "Decent build, but shipping took longer than expected and instructions were sparse. Still an okay purchase.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.459
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_018",
+      "product_name": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Computers & Accessories",
+      "price": 99.99,
+      "avg_rating": 3.96,
+      "avg_sentiment": 0.522,
+      "review_count": 117,
+      "cluster_affinity": {
+        "2": 88,
+        "1": 10,
+        "0": 17,
+        "3": 2
+      },
+      "sample_reviews": [
+        {
+          "title": "Waste of hard-earned money",
+          "text": "Overheats quickly and performance drops significantly. I expected much better durability for this price.",
+          "rating": 1.0,
+          "sentiment": "Negative",
+          "compound": -0.077
+        },
+        {
+          "title": "Decent product for the price",
+          "text": "Decent build, but shipping took longer than expected and instructions were sparse. Still an okay purchase.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.329
+        },
+        {
+          "title": "Flawless performance",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.84
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_016",
+      "product_name": "YETI Tundra 45 Cooler",
+      "category": "Sports & Outdoors",
+      "price": 325.0,
+      "avg_rating": 4.23,
+      "avg_sentiment": 0.595,
+      "review_count": 115,
+      "cluster_affinity": {
+        "2": 85,
+        "3": 5,
+        "1": 5,
+        "0": 20
+      },
+      "sample_reviews": [
+        {
+          "title": "Super fast delivery and fantastic build",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.922
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "I have been using this daily for over a month now. Durable, reliable, and exceeded my expectations completely.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.637
+        },
+        {
+          "title": "Works like magic",
+          "text": "I am genuinely impressed by the build quality and attention to detail. Set up took less than two minutes.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.681
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_006",
+      "product_name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
+      "category": "Home & Kitchen",
+      "price": 89.99,
+      "avg_rating": 4.11,
+      "avg_sentiment": 0.56,
+      "review_count": 114,
+      "cluster_affinity": {
+        "2": 81,
+        "3": 7,
+        "0": 20,
+        "1": 6
+      },
+      "sample_reviews": [
+        {
+          "title": "Does the job nothing extraordinary",
+          "text": "Decent build, but shipping took longer than expected and instructions were sparse. Still an okay purchase.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.329
+        },
+        {
+          "title": "Brilliant product!",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.915
+        },
+        {
+          "title": "Disappointing experience",
+          "text": "Arrived with missing parts and a damaged box. Regret buying this, look elsewhere for better alternatives.",
+          "rating": 1.0,
+          "sentiment": "Negative",
+          "compound": -0.802
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_001",
+      "product_name": "Echo Dot Smart Speaker with Alexa",
+      "category": "Electronics",
+      "price": 49.99,
+      "avg_rating": 4.0,
+      "avg_sentiment": 0.5,
+      "review_count": 113,
+      "cluster_affinity": {
+        "2": 78,
+        "0": 23,
+        "3": 5,
+        "1": 7
+      },
+      "sample_reviews": [
+        {
+          "title": "Waste of hard-earned money",
+          "text": "Constantly disconnects and glitches out. Very frustrating experience, will be initiating a return immediately.",
+          "rating": 1.0,
+          "sentiment": "Negative",
+          "compound": -0.75
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "I have been using this daily for over a month now. Durable, reliable, and exceeded my expectations completely.",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.637
+        },
+        {
+          "title": "Super fast delivery and fantastic build",
+          "text": "Outstanding performance! Battery life lasts days and the design is sleek and modern. Very happy with this purchase.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.948
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_012",
+      "product_name": "Philips Sonicare ProtectiveClean Toothbrush",
+      "category": "Beauty & Health",
+      "price": 69.95,
+      "avg_rating": 4.01,
+      "avg_sentiment": 0.515,
+      "review_count": 111,
+      "cluster_affinity": {
+        "1": 13,
+        "0": 13,
+        "2": 78,
+        "3": 7
+      },
+      "sample_reviews": [
+        {
+          "title": "Very frustrated with performance",
+          "text": "The build quality is very cheap and feels flimsy. Definitely does not live up to the advertising claims.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.248
+        },
+        {
+          "title": "Poor quality and terrible support",
+          "text": "Extremely disappointed with this item. It malfunctioned shortly after arrival and customer support was unhelpful.",
+          "rating": 1.0,
+          "sentiment": "Negative",
+          "compound": -0.636
+        },
+        {
+          "title": "Absolute game changer",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.691
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_017",
+      "product_name": "Atomic Habits by James Clear Hardcover",
+      "category": "Books",
+      "price": 14.99,
+      "avg_rating": 4.11,
+      "avg_sentiment": 0.542,
+      "review_count": 107,
+      "cluster_affinity": {
+        "1": 7,
+        "2": 76,
+        "0": 20,
+        "3": 4
+      },
+      "sample_reviews": [
+        {
+          "title": "Does the job nothing extraordinary",
+          "text": "The product works fine for daily tasks, but the materials feel a bit lightweight. Acceptable for this price point.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.519
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "I have been using this daily for over a month now. Durable, reliable, and exceeded my expectations completely.",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.637
+        },
+        {
+          "title": "Good but could be improved",
+          "text": "Good functionality overall, though some features feel somewhat clunky. Expected a bit more refinement.",
+          "rating": 3.0,
+          "sentiment": "Positive",
+          "compound": 0.874
+        }
+      ]
+    },
+    {
+      "product_id": "PROD_019",
+      "product_name": "Dell UltraSharp 27-inch 4K USB-C Monitor",
+      "category": "Computers & Accessories",
+      "price": 549.99,
+      "avg_rating": 3.9,
+      "avg_sentiment": 0.475,
+      "review_count": 106,
+      "cluster_affinity": {
+        "2": 78,
+        "0": 23,
+        "1": 3,
+        "3": 2
+      },
+      "sample_reviews": [
+        {
+          "title": "Poor quality and terrible support",
+          "text": "The build quality is very cheap and feels flimsy. Definitely does not live up to the advertising claims.",
+          "rating": 2.0,
+          "sentiment": "Negative",
+          "compound": -0.202
+        },
+        {
+          "title": "Incredible quality and value",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 5.0,
+          "sentiment": "Positive",
+          "compound": 0.796
+        },
+        {
+          "title": "Best purchase of the year",
+          "text": "Fantastic customer service and stellar quality. It solved all my previous issues effortlessly. 10/10 recommendation!",
+          "rating": 4.0,
+          "sentiment": "Positive",
+          "compound": 0.872
+        }
+      ]
+    }
+  ]
+}

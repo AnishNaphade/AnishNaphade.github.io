@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anish Naphade — Interactive AI & Systems Demos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg: #0b0f17; --card: #121826; --border: #1f293d; --text: #f3f4f6; --muted: #9ca3af; --accent: #3b82f6; --accent2: #10b981; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter Tight', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .nav { border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; max-width: 1120px; margin: 0 auto; }
+    .brand { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 80px; }
+    .hero { margin-bottom: 48px; }
+    .badge { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent2); background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.25); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 12px; }
+    .sub { color: var(--muted); font-size: 17px; max-width: 720px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: border-color 0.2s, transform 0.2s; }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+    .card h2 { font-size: 20px; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .card p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+    .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .pill { font-family: 'JetBrains Mono', monospace; font-size: 11px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); padding: 4px 8px; border-radius: 6px; color: #d1d5db; }
+    .actions { display: flex; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 9px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none; transition: opacity 0.15s; }
+    .btn-primary { background: var(--accent); color: #fff; flex: 1; }
+    .btn-ghost { border: 1px solid var(--border); color: var(--text); }
+    .btn:hover { opacity: 0.9; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding-top: 48px; border-top: 1px solid var(--border); margin-top: 56px; }
+    footer a { color: var(--text); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/demos/">Anish Naphade <span style="color:var(--muted);font-weight:400">/ Demos</span></a>
+    <nav class="nav-links">
+      <a href="/demos/traff-ai/">Traff-AI</a>
+      <a href="/demos/sentiment/">Sentiment RecSys</a>
+      <a href="/demos/lunar/">Lunar ESRGAN</a>
+      <a href="https://anishnaphade.github.io/" target="_blank">Portfolio</a>
+      <a href="https://github.com/AnishNaphade" target="_blank">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">EDGE-CACHED • ZERO COLD START</span>
+      <h1>Interactive AI &amp; Distributed Systems Demos</h1>
+      <p class="sub">Live, instant-load explorations backed by real outputs, datasets, and benchmarks from my published research and engineering systems.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div>
+          <div class="tag">Computer Vision • Distributed Pipeline</div>
+          <h2>Traff-AI Vehicle Speed &amp; ANPR</h2>
+          <p>Inspect real YOLOv11 + ByteTrack vehicle tracking snapshots, OCR plate confidence scores, and the Celery + Redis distributed worker pipeline.</p>
+          <div class="metrics">
+            <span class="pill">~70% Latency Reduction</span>
+            <span class="pill">19 Tracked Snapshots</span>
+            <span class="pill">YOLOv11 + EasyOCR</span>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="/demos/traff-ai/">Open Live Inspector</a>
+          <a class="btn btn-ghost" href="https://github.com/AnishNaphade/Traff-AI-v2" target="_blank">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="tag">Scopus Elsevier ACT-2025 • NLP + Clustering</div>
+          <h2>Sentiment-Aware Recommender</h2>
+          <p>Explore 350 K-Means customer personas and run live Cosine Similarity product recommendations across 2,372 Amazon reviews scored via Stanford CoreNLP.</p>
+          <div class="metrics">
+            <span class="pill">350 Customer Profiles</span>
+            <span class="pill">2,372 Reviews</span>
+            <span class="pill">Cosine + K-Means</span>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="/demos/sentiment/">Open Live Recommender</a>
+          <a class="btn btn-ghost" href="https://github.com/AnishNaphade/sentiment-customer-recommendation" target="_blank">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="tag">Scopus Elsevier ACT-2026 • Generative AI</div>
+          <h2>Lunar 4x Super-Resolution</h2>
+          <p>Interactive before/after comparison slider on real 64×64 to 256×256 ESRGAN + DCGAN lunar surface upscaling trained with VGG-19 perceptual loss.</p>
+          <div class="metrics">
+            <span class="pill">29.92 dB PSNR (+18%)</span>
+            <span class="pill">0.8634 SSIM</span>
+            <span class="pill">0.70 FID</span>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="/demos/lunar/">Open Interactive Slider</a>
+          <a class="btn btn-ghost" href="https://github.com/AnishNaphade/Lunar-Image-Generation-and-Super-Resolution" target="_blank">GitHub</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      Built by <a href="https://anishnaphade.github.io/" target="_blank">Anish Naphade</a> • B.Tech AI &amp; DS, VIT Pune • <a href="mailto:anishnaphade@gmail.com">anishnaphade@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
